@@ -20,7 +20,7 @@ Applying the dotfiles also sets the macOS appearance to dark; some apps may need
 - Zsh, Oh My Zsh, and Powerlevel10k
 - Neovim with LazyVim
 - OpenCode V2 via its native installer (no global Node.js required; update with `opencode upgrade`)
-- Mise-managed global CLI tools: Neovim, tmux, lazygit, ripgrep, fd, delta, and tree-sitter
+- Mise-managed global CLI tools: Go, Neovim, tmux, lazygit, ripgrep, fd, delta, tree-sitter, `age`, and `sops`
 - Delta is pinned to 0.18.2 on Intel Macs because newer upstream releases no longer include Intel macOS binaries.
 - Hack Nerd Font in `~/Library/Fonts/Hack`
 
